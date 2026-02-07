@@ -1,0 +1,4 @@
+curl -X GET "https://clob.polymarket.com/wallet" \
+  -H "POLY-API-KEY: 019c3675-0a90-795f-8562-10e3c778b310" \
+  -H "POLY-API-SECRET: 2dYbA80R3b7y9eD4cNtNSzvSgxf_dlRFcfNuK_K8R08=" \
+  -H "POLY-API-PASSPHRASE: d87a9525b956623f3d9f3b234d982c4c0903be5c8194afe5b5c7a3352ff861f9"

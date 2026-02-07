@@ -1,0 +1,30 @@
+.env
+.env.*
+target/
+node_modules/
+venv/
+__pycache__/
+*.log
+# Rust
+/target
+**/*.rs.bk
+
+# Env files (secrets!)
+.env
+.env.*
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+config.json
+
+# Environment files (CRITICAL - NEVER commit!)
+.env
+.env.local
+.env.*.local
+
+# Config files with secrets
+config.json
+config.*.json
